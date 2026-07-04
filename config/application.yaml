@@ -1,0 +1,28 @@
+app:
+  name: "ai-genai-computer-use"
+  version: "1.0.0"
+
+computer_use:
+  model: "claude-sonnet-4-20250514"
+  display_width: 1920
+  display_height: 1080
+  max_actions_per_session: 100
+  screenshot_quality: 85
+  action_delay_ms: 500
+
+security:
+  allowed_domains: ["localhost", "example.com"]
+  blocked_actions: ["rm", "del", "format", "shutdown"]
+  max_url_length: 2048
+  sandbox_enabled: true
+  injection_detection: true
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/app.log"
