@@ -2,6 +2,19 @@
 
 Claude Computer Use API integration for autonomous desktop automation with security hardening, prompt injection defense, and action whitelisting.
 
+## Key Learning Objectives
+
+- Understand how large language models interpret screenshots to perceive and reason about graphical user interfaces
+- Implement an autonomous screenshot-to-action loop that drives desktop applications without human intervention
+- Apply visual grounding techniques that map model outputs to precise screen coordinates for clicking, typing, and scrolling
+- Build security layers including action whitelisting, domain filtering, and command blocklists to constrain AI-driven automation
+- Detect and defend against prompt injection attacks embedded in screenshots or on-screen text
+- Design a pipeline orchestrator that manages multi-step tasks with retry logic, timeouts, and session state
+- Integrate the Anthropic Claude Computer Use API with proper tool definitions, message formatting, and response parsing
+- Develop validation schemas using Pydantic to enforce type-safe action models and task configurations
+- Containerize an AI automation service with Docker and expose it through a FastAPI REST interface
+- Write integration and unit tests for non-deterministic AI workflows using mocking and assertion strategies
+
 ## Table of Contents
 
 1. [Overview](#overview)
