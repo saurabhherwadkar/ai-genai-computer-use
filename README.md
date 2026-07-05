@@ -2,7 +2,7 @@
 
 Claude Computer Use API integration for autonomous desktop automation with security hardening, prompt injection defense, and action whitelisting.
 
-## Key Learning Objectives
+## Objectives
 
 - Understand how large language models interpret screenshots to perceive and reason about graphical user interfaces
 - Implement an autonomous screenshot-to-action loop that drives desktop applications without human intervention
